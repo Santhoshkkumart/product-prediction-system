@@ -1,0 +1,25 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply min-h-screen font-sans antialiased;
+}
+
+#root {
+  @apply min-h-screen;
+}
+
+.glass {
+  @apply border border-white/20 bg-white/10 backdrop-blur-2xl shadow-glass;
+}
+
+.light .glass {
+  @apply border-sky-200/60 bg-white/70;
+}
